@@ -1,0 +1,82 @@
+body {
+    background-color: #0a0e11;
+    margin: auto; 
+}
+
+h1 {
+    
+    color: #f1f0ee;
+    font-family: "Anton", sans-serif;
+    font-size: 100px;
+    position: absolute;
+    top: 30%;
+    right: 24.5%;
+}
+
+#guitarHeader {
+    -webkit-mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 1) 50%, rgba(0, 0, 0, 0) 100%);
+    mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 1) 50%, rgba(0, 0, 0, 0) 100%);
+}
+
+#concept {
+    display: flex;
+    color: #f1f0ee;
+    font-size: 30px;
+    margin: 5%;
+    text-align: justify;
+}
+
+.partList {
+    gap: 30px;
+    display: flex;
+    flex-wrap: wrap;
+    width: 50%;
+    margin: auto;
+    text-align: justify;
+}
+
+.red, .white {
+    border-radius: 3%;
+    padding: 20px;
+    flex: 1 1 calc(33.33% - 30px);    
+}
+
+.red {
+    background-color: #9B1D20;
+    color:#f1f0ee;
+}
+
+.white {
+    background-color: #f1f0ee;
+    color: black;
+}
+
+.white h2 {
+    color: black;
+}
+
+.partImage {
+    width: 100%;        
+    height: 200px;
+    object-fit: cover;
+    border-radius: 3%;
+}
+
+.links {
+    gap: 30px;
+    display: flex;
+    flex-direction: column;    
+}
+
+address {
+    color: #f1f0ee;
+    text-align: center;
+    font-family: "Anton", sans-serif;
+    font-style: normal;
+}
+
+h2 {
+    text-align: center;
+    color: #f1f0ee;
+    font-family: "Anton", sans-serif;
+}
